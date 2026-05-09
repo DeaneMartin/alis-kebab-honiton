@@ -1,0 +1,2730 @@
+{
+  "$schema": "Generated from scripts/seed-menu.ts via build-menu-json.ts",
+  "categories": [
+    {
+      "name": "Kebabs",
+      "slug": "kebabs",
+      "description": "Freshly grilled kebabs served in warm pitta with crisp salad and your choice of sauce",
+      "sort_order": 1,
+      "image_url": "https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Doner Kebab",
+          "slug": "doner-kebab",
+          "description": "Classic doner meat with fresh salad and pitta bread. Served with your choice of sauce.",
+          "base_price": 6.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Small",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "Large",
+              "price_adjustment": 2,
+              "is_default": false,
+              "sort_order": 2
+            }
+          ],
+          "options": [
+            {
+              "name": "Salad",
+              "option_type": "multiple",
+              "is_required": false,
+              "choices": [
+                {
+                  "name": "Lettuce",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Tomato",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Onion",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Cucumber",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Red Cabbage",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Extra Meat",
+              "price": 2.5
+            },
+            {
+              "name": "Extra Cheese",
+              "price": 1
+            },
+            {
+              "name": "Jalapeños",
+              "price": 0.5
+            }
+          ]
+        },
+        {
+          "name": "Chicken Doner Kebab",
+          "slug": "chicken-doner-kebab",
+          "description": "Tender chicken doner meat with fresh salad and warm pitta bread.",
+          "base_price": 6.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1633321702518-7feccafb94d5?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Small",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "Large",
+              "price_adjustment": 2,
+              "is_default": false,
+              "sort_order": 2
+            }
+          ],
+          "options": [
+            {
+              "name": "Salad",
+              "option_type": "multiple",
+              "is_required": false,
+              "choices": [
+                {
+                  "name": "Lettuce",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Tomato",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Onion",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Cucumber",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Red Cabbage",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Extra Meat",
+              "price": 2.5
+            },
+            {
+              "name": "Extra Cheese",
+              "price": 1
+            },
+            {
+              "name": "Jalapeños",
+              "price": 0.5
+            }
+          ]
+        },
+        {
+          "name": "Lamb Shish Kebab",
+          "slug": "lamb-shish-kebab",
+          "description": "Marinated cubes of lamb, chargrilled and served with salad and pitta bread.",
+          "base_price": 8.5,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten"
+          ],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1626082929543-5bab709c0e51?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Small",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "Large",
+              "price_adjustment": 2.5,
+              "is_default": false,
+              "sort_order": 2
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Meat",
+              "price": 3.5
+            },
+            {
+              "name": "Extra Cheese",
+              "price": 1
+            }
+          ]
+        },
+        {
+          "name": "Chicken Shish Kebab",
+          "slug": "chicken-shish-kebab",
+          "description": "Marinated chicken breast pieces, chargrilled and served with salad and pitta bread.",
+          "base_price": 7.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten"
+          ],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1604908554007-b0d5c19a5947?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Small",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "Large",
+              "price_adjustment": 2.5,
+              "is_default": false,
+              "sort_order": 2
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Meat",
+              "price": 3
+            },
+            {
+              "name": "Extra Cheese",
+              "price": 1
+            }
+          ]
+        },
+        {
+          "name": "Kofta Kebab",
+          "slug": "kofta-kebab",
+          "description": "Seasoned minced lamb kofta, chargrilled and served with salad and pitta bread.",
+          "base_price": 7.5,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": true,
+          "allergens": [
+            "Gluten"
+          ],
+          "sort_order": 5,
+          "image_url": "https://images.unsplash.com/photo-1606755962773-d324e2dabd9b?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Small",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "Large",
+              "price_adjustment": 2.5,
+              "is_default": false,
+              "sort_order": 2
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Meat",
+              "price": 3
+            },
+            {
+              "name": "Extra Cheese",
+              "price": 1
+            }
+          ]
+        },
+        {
+          "name": "Mixed Kebab",
+          "slug": "mixed-kebab",
+          "description": "A generous mix of doner meat, chicken shish, and lamb shish with salad and pitta.",
+          "base_price": 9.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 6,
+          "image_url": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Small",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "Large",
+              "price_adjustment": 3,
+              "is_default": false,
+              "sort_order": 2
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Meat",
+              "price": 3.5
+            },
+            {
+              "name": "Extra Cheese",
+              "price": 1
+            }
+          ]
+        },
+        {
+          "name": "Falafel Kebab",
+          "slug": "falafel-kebab",
+          "description": "Homemade falafel with hummus, fresh salad, and warm pitta bread. A vegetarian favourite.",
+          "base_price": 6,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Sesame"
+          ],
+          "sort_order": 7,
+          "image_url": "https://images.unsplash.com/photo-1593001872095-7d5b3868fb1d?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Regular",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Falafel",
+              "price": 2
+            },
+            {
+              "name": "Hummus",
+              "price": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Combination Kebabs",
+      "slug": "combination-kebabs",
+      "description": "Our biggest, most loaded kebab platters — perfect for sharing or when you're properly hungry",
+      "sort_order": 2,
+      "image_url": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Doner & Shish Combo",
+          "slug": "doner-shish-combo",
+          "description": "Doner meat plus your choice of lamb or chicken shish. Served with double salad and pitta.",
+          "base_price": 10.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Shish Choice",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Lamb Shish",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Chicken Shish",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Extra Meat",
+              "price": 3.5
+            },
+            {
+              "name": "Chips",
+              "price": 2.5
+            }
+          ]
+        },
+        {
+          "name": "Mixed Grill Platter",
+          "slug": "mixed-grill-platter",
+          "description": "The ultimate kebab experience — doner, lamb shish, chicken shish, and kofta kebab. Served with double pitta, salad, and chips.",
+          "base_price": 14.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Pitta",
+              "price": 0.8
+            },
+            {
+              "name": "Garlic Bread",
+              "price": 2.5
+            }
+          ]
+        },
+        {
+          "name": "Family Kebab Platter",
+          "slug": "family-kebab-platter",
+          "description": "Feeds 3-4 people. A massive platter of doner, chicken shish, lamb shish, kofta, 4 pittas, large salad, and large chips.",
+          "base_price": 26,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Pitta",
+              "price": 0.8
+            },
+            {
+              "name": "Bottle of Drink",
+              "price": 1.5
+            }
+          ]
+        },
+        {
+          "name": "Kebab Box Meal",
+          "slug": "kebab-box-meal",
+          "description": "Your choice of kebab meat served on a bed of chips with salad, sauce, and a can of drink.",
+          "base_price": 9.5,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Meat Choice",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Doner Meat",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Chicken Doner",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Lamb Shish",
+                  "price_adjustment": 2
+                },
+                {
+                  "name": "Chicken Shish",
+                  "price_adjustment": 1.5
+                },
+                {
+                  "name": "Mixed",
+                  "price_adjustment": 3
+                }
+              ]
+            },
+            {
+              "name": "Drink Choice",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Coca-Cola",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Diet Coke",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Fanta",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Sprite",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Water",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Extra Sauce",
+              "price": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wraps",
+      "slug": "wraps",
+      "description": "All the kebab goodness, wrapped up tight. Easy to eat, hard to beat.",
+      "sort_order": 3,
+      "image_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Doner Wrap",
+          "slug": "doner-wrap",
+          "description": "Doner meat with fresh salad and sauce, wrapped in a toasted tortilla.",
+          "base_price": 7,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Meat",
+              "price": 2.5
+            },
+            {
+              "name": "Chips",
+              "price": 2.5
+            },
+            {
+              "name": "Make it a Meal (+ Chips + Drink)",
+              "price": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Chicken Wrap",
+          "slug": "chicken-wrap",
+          "description": "Chicken doner or chicken shish with fresh salad and sauce in a toasted tortilla.",
+          "base_price": 7,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Chicken Type",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Chicken Doner",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Chicken Shish",
+                  "price_adjustment": 1
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Extra Meat",
+              "price": 2.5
+            },
+            {
+              "name": "Chips",
+              "price": 2.5
+            },
+            {
+              "name": "Make it a Meal",
+              "price": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Kofta Wrap",
+          "slug": "kofta-wrap",
+          "description": "Spiced lamb kofta with salad and sauce, wrapped in a toasted tortilla. Big flavour.",
+          "base_price": 7.5,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": true,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1604467794349-0b74285de7e7?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Kofta",
+              "price": 3
+            },
+            {
+              "name": "Chips",
+              "price": 2.5
+            },
+            {
+              "name": "Make it a Meal",
+              "price": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Falafel Wrap",
+          "slug": "falafel-wrap",
+          "description": "Homemade falafel with hummus, fresh salad, and pickles in a toasted tortilla.",
+          "base_price": 6.5,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Sesame"
+          ],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1604467794349-0b74285de7e7?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Hummus",
+              "price": 1
+            },
+            {
+              "name": "Chips",
+              "price": 2.5
+            }
+          ]
+        },
+        {
+          "name": "Mixed Grill Wrap",
+          "slug": "mixed-grill-wrap",
+          "description": "A loaded wrap with doner, chicken shish, and lamb shish. For serious appetites.",
+          "base_price": 9,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 5,
+          "image_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Meat",
+              "price": 3
+            },
+            {
+              "name": "Make it a Meal",
+              "price": 3.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Burgers",
+      "slug": "burgers",
+      "description": "Proper burgers made with quality beef and chicken. Served in a toasted bun with fresh toppings.",
+      "sort_order": 4,
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Beef Burger",
+          "slug": "beef-burger",
+          "description": "Quarter-pounder beef patty with lettuce, tomato, onion, and burger sauce in a toasted bun.",
+          "base_price": 4,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy",
+            "Egg"
+          ],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Single",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "Double",
+              "price_adjustment": 2.5,
+              "is_default": false,
+              "sort_order": 2
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Cheese",
+              "price": 0.8
+            },
+            {
+              "name": "Bacon",
+              "price": 1.5
+            },
+            {
+              "name": "Chips",
+              "price": 2.5
+            },
+            {
+              "name": "Make it a Meal (+ Chips + Drink)",
+              "price": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Cheeseburger",
+          "slug": "cheeseburger",
+          "description": "Quarter-pounder beef patty with melted cheese, lettuce, tomato, onion, and burger sauce.",
+          "base_price": 4.8,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy",
+            "Egg"
+          ],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Single",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "Double",
+              "price_adjustment": 2.5,
+              "is_default": false,
+              "sort_order": 2
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Bacon",
+              "price": 1.5
+            },
+            {
+              "name": "Chips",
+              "price": 2.5
+            },
+            {
+              "name": "Make it a Meal",
+              "price": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Chicken Burger",
+          "slug": "chicken-burger",
+          "description": "Crispy breaded chicken fillet with lettuce, mayo, and tomato in a toasted bun.",
+          "base_price": 4.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy",
+            "Egg"
+          ],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1606755962773-d324e2dabd9b?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Single",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "Double",
+              "price_adjustment": 3,
+              "is_default": false,
+              "sort_order": 2
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Cheese",
+              "price": 0.8
+            },
+            {
+              "name": "Chips",
+              "price": 2.5
+            },
+            {
+              "name": "Make it a Meal",
+              "price": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Spicy Chicken Burger",
+          "slug": "spicy-chicken-burger",
+          "description": "Spicy breaded chicken fillet with lettuce, chilli mayo, and jalapeños in a toasted bun. Hot stuff.",
+          "base_price": 4.8,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": true,
+          "allergens": [
+            "Gluten",
+            "Dairy",
+            "Egg"
+          ],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1610614819513-58e34989848b?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Cheese",
+              "price": 0.8
+            },
+            {
+              "name": "Chips",
+              "price": 2.5
+            },
+            {
+              "name": "Make it a Meal",
+              "price": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Veggie Burger",
+          "slug": "veggie-burger",
+          "description": "Vegetable patty with lettuce, tomato, onion, and mayo in a toasted bun.",
+          "base_price": 4,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy",
+            "Egg"
+          ],
+          "sort_order": 5,
+          "image_url": "https://images.unsplash.com/photo-1520072959219-c595dc870360?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Cheese",
+              "price": 0.8
+            },
+            {
+              "name": "Chips",
+              "price": 2.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pizzas",
+      "slug": "pizzas",
+      "description": "Hand-stretched pizzas loaded with toppings. Available in 7\", 10\", and 12\" sizes.",
+      "sort_order": 5,
+      "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Margherita Pizza",
+          "slug": "margherita-pizza",
+          "description": "Classic tomato base with mozzarella cheese and fresh basil.",
+          "base_price": 5.5,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "7 inch",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "10 inch",
+              "price_adjustment": 3,
+              "is_default": false,
+              "sort_order": 2
+            },
+            {
+              "name": "12 inch",
+              "price_adjustment": 5,
+              "is_default": false,
+              "sort_order": 3
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Pepperoni",
+              "price": 1.5
+            },
+            {
+              "name": "Mushrooms",
+              "price": 1
+            },
+            {
+              "name": "Onions",
+              "price": 1
+            },
+            {
+              "name": "Sweetcorn",
+              "price": 1
+            },
+            {
+              "name": "Jalapeños",
+              "price": 1
+            }
+          ]
+        },
+        {
+          "name": "Pepperoni Pizza",
+          "slug": "pepperoni-pizza",
+          "description": "Loaded with pepperoni on a tomato and mozzarella base. The classic crowd-pleaser.",
+          "base_price": 6.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "7 inch",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "10 inch",
+              "price_adjustment": 3,
+              "is_default": false,
+              "sort_order": 2
+            },
+            {
+              "name": "12 inch",
+              "price_adjustment": 5,
+              "is_default": false,
+              "sort_order": 3
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Pepperoni",
+              "price": 1.5
+            },
+            {
+              "name": "Mushrooms",
+              "price": 1
+            },
+            {
+              "name": "Jalapeños",
+              "price": 1
+            }
+          ]
+        },
+        {
+          "name": "Hawaiian Pizza",
+          "slug": "hawaiian-pizza",
+          "description": "Ham and pineapple on a tomato and mozzarella base. Sweet meets savoury.",
+          "base_price": 6.5,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1565299715199-866c917206bb?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "7 inch",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "10 inch",
+              "price_adjustment": 3,
+              "is_default": false,
+              "sort_order": 2
+            },
+            {
+              "name": "12 inch",
+              "price_adjustment": 5,
+              "is_default": false,
+              "sort_order": 3
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Ham",
+              "price": 1.5
+            }
+          ]
+        },
+        {
+          "name": "Meat Feast Pizza",
+          "slug": "meat-feast-pizza",
+          "description": "Pepperoni, ham, spicy beef, and chicken on a tomato and mozzarella base. For meat lovers.",
+          "base_price": 8,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "7 inch",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "10 inch",
+              "price_adjustment": 3.5,
+              "is_default": false,
+              "sort_order": 2
+            },
+            {
+              "name": "12 inch",
+              "price_adjustment": 6,
+              "is_default": false,
+              "sort_order": 3
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Extra Pepperoni",
+              "price": 1.5
+            }
+          ]
+        },
+        {
+          "name": "Vegetarian Pizza",
+          "slug": "vegetarian-pizza",
+          "description": "Mushrooms, peppers, onions, sweetcorn, and olives on a tomato and mozzarella base.",
+          "base_price": 6.5,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 5,
+          "image_url": "https://images.unsplash.com/photo-1571066811602-716837d681de?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "7 inch",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "10 inch",
+              "price_adjustment": 3,
+              "is_default": false,
+              "sort_order": 2
+            },
+            {
+              "name": "12 inch",
+              "price_adjustment": 5,
+              "is_default": false,
+              "sort_order": 3
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Jalapeños",
+              "price": 1
+            }
+          ]
+        },
+        {
+          "name": "Doner Kebab Pizza",
+          "slug": "doner-kebab-pizza",
+          "description": "Doner meat on a tomato and mozzarella base — it shouldn't work, but it really does.",
+          "base_price": 7.5,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 6,
+          "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1600&q=80",
+          "variants": [
+            {
+              "name": "7 inch",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "10 inch",
+              "price_adjustment": 3.5,
+              "is_default": false,
+              "sort_order": 2
+            },
+            {
+              "name": "12 inch",
+              "price_adjustment": 6,
+              "is_default": false,
+              "sort_order": 3
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Jalapeños",
+              "price": 1
+            },
+            {
+              "name": "Garlic Sauce Drizzle",
+              "price": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Peri Peri",
+      "slug": "peri-peri",
+      "description": "Flame-grilled peri peri chicken with your choice of spice level. Marinated for 24 hours.",
+      "sort_order": 6,
+      "image_url": "https://images.unsplash.com/photo-1598103442947-8a23b6e0e8b2?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "1/4 Peri Peri Chicken",
+          "slug": "quarter-peri-peri-chicken",
+          "description": "A quarter chicken marinated in our signature peri peri sauce and flame-grilled.",
+          "base_price": 5.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": true,
+          "is_spicy": true,
+          "allergens": [],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1598103442947-8a23b6e0e8b2?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Spice Level",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Lemon & Herb (Mild)",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Medium",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Hot",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Extra Hot",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Chips",
+              "price": 2.5
+            },
+            {
+              "name": "Coleslaw",
+              "price": 1.5
+            },
+            {
+              "name": "Peri Peri Dip",
+              "price": 0.8
+            }
+          ]
+        },
+        {
+          "name": "1/2 Peri Peri Chicken",
+          "slug": "half-peri-peri-chicken",
+          "description": "Half a chicken marinated in our signature peri peri sauce and flame-grilled to perfection.",
+          "base_price": 8.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": true,
+          "is_spicy": true,
+          "allergens": [],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1598103442947-8a23b6e0e8b2?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Spice Level",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Lemon & Herb (Mild)",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Medium",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Hot",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Extra Hot",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "2 Regular Sides",
+              "price": 4.5
+            },
+            {
+              "name": "Peri Peri Dip",
+              "price": 0.8
+            }
+          ]
+        },
+        {
+          "name": "Whole Peri Peri Chicken",
+          "slug": "whole-peri-peri-chicken",
+          "description": "A whole chicken marinated and flame-grilled. Serves 2-3. Comes with 2 large sides.",
+          "base_price": 16,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": true,
+          "is_spicy": true,
+          "allergens": [],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1598103442947-8a23b6e0e8b2?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Spice Level",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Lemon & Herb (Mild)",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Medium",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Hot",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Extra Hot",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Extra Side",
+              "price": 3
+            },
+            {
+              "name": "Peri Peri Dip",
+              "price": 0.8
+            }
+          ]
+        },
+        {
+          "name": "Peri Peri Wings (8 pcs)",
+          "slug": "peri-peri-wings",
+          "description": "8 flame-grilled chicken wings in our signature peri peri marinade. Addictive stuff.",
+          "base_price": 6,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": true,
+          "is_spicy": true,
+          "allergens": [],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Spice Level",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Lemon & Herb (Mild)",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Medium",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Hot",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Extra Hot",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Chips",
+              "price": 2.5
+            },
+            {
+              "name": "Peri Peri Dip",
+              "price": 0.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chicken",
+      "slug": "chicken",
+      "description": "Crispy fried chicken, nuggets, and strips. Classic takeaway comfort food.",
+      "sort_order": 7,
+      "image_url": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f51?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Chicken Nuggets (6 pcs)",
+          "slug": "chicken-nuggets-6",
+          "description": "6 crispy breaded chicken nuggets. Served with your choice of dip.",
+          "base_price": 3.5,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Egg"
+          ],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f51?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Dip",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Ketchup",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "BBQ",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Garlic Mayo",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Sweet Chilli",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Chips",
+              "price": 2.5
+            }
+          ]
+        },
+        {
+          "name": "Chicken Nuggets (9 pcs)",
+          "slug": "chicken-nuggets-9",
+          "description": "9 crispy breaded chicken nuggets with your choice of dip.",
+          "base_price": 4.5,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Egg"
+          ],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f51?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Dip",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Ketchup",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "BBQ",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Garlic Mayo",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Sweet Chilli",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Chips",
+              "price": 2.5
+            }
+          ]
+        },
+        {
+          "name": "Chicken Strips (3 pcs)",
+          "slug": "chicken-strips-3",
+          "description": "3 crispy breaded chicken strips. Served with your choice of dip.",
+          "base_price": 4.5,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Egg"
+          ],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f51?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Dip",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Ketchup",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "BBQ",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Garlic Mayo",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Sweet Chilli",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Chips",
+              "price": 2.5
+            }
+          ]
+        },
+        {
+          "name": "Popcorn Chicken",
+          "slug": "popcorn-chicken",
+          "description": "Bite-sized crispy chicken pieces. Perfect for snacking. Served with a dip.",
+          "base_price": 4,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Egg"
+          ],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f51?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Dip",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Ketchup",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "BBQ",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Garlic Mayo",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Sweet Chilli",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Chips",
+              "price": 2.5
+            }
+          ]
+        },
+        {
+          "name": "Chicken Strip Wrap",
+          "slug": "chicken-strip-wrap",
+          "description": "3 crispy chicken strips with lettuce, tomato, and mayo in a toasted tortilla wrap.",
+          "base_price": 6,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Egg",
+            "Dairy"
+          ],
+          "sort_order": 5,
+          "image_url": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f51?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Chips",
+              "price": 2.5
+            },
+            {
+              "name": "Make it a Meal",
+              "price": 3.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sides",
+      "slug": "sides",
+      "description": "Chips, onion rings, and all the extras that make a meal complete.",
+      "sort_order": 8,
+      "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Chips",
+          "slug": "chips",
+          "description": "Golden, crispy chips. The essential takeaway side.",
+          "base_price": 2.5,
+          "is_popular": true,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Regular",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "Large",
+              "price_adjustment": 1.5,
+              "is_default": false,
+              "sort_order": 2
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Cheese",
+              "price": 1
+            },
+            {
+              "name": "Garlic Mayo Dip",
+              "price": 0.8
+            }
+          ]
+        },
+        {
+          "name": "Cheesy Chips",
+          "slug": "cheesy-chips",
+          "description": "Our crispy chips loaded with melted cheese. Utterly irresistible.",
+          "base_price": 3.5,
+          "is_popular": true,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [
+            "Dairy"
+          ],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1599921841143-819065a55cc6?auto=format&fit=crop&w=1200&q=80",
+          "variants": [
+            {
+              "name": "Regular",
+              "price_adjustment": 0,
+              "is_default": true,
+              "sort_order": 1
+            },
+            {
+              "name": "Large",
+              "price_adjustment": 1.5,
+              "is_default": false,
+              "sort_order": 2
+            }
+          ],
+          "options": [],
+          "addons": [
+            {
+              "name": "Doner Meat on Top",
+              "price": 3
+            },
+            {
+              "name": "Jalapeños",
+              "price": 0.5
+            }
+          ]
+        },
+        {
+          "name": "Onion Rings (8 pcs)",
+          "slug": "onion-rings",
+          "description": "8 crispy battered onion rings. Golden and crunchy.",
+          "base_price": 3,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten"
+          ],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Coleslaw",
+          "slug": "coleslaw",
+          "description": "Fresh and creamy coleslaw. The perfect kebab companion.",
+          "base_price": 1.5,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [
+            "Egg"
+          ],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1623653387945-2fd25214f8fc?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Garlic Bread",
+          "slug": "garlic-bread",
+          "description": "Toasted garlic bread with melted butter. Simple and delicious.",
+          "base_price": 2.5,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 5,
+          "image_url": "https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Cheese",
+              "price": 1
+            }
+          ]
+        },
+        {
+          "name": "Garlic Bread with Cheese",
+          "slug": "garlic-bread-cheese",
+          "description": "Toasted garlic bread topped with melted mozzarella. Next level.",
+          "base_price": 3.5,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 6,
+          "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Mozzarella Sticks (6 pcs)",
+          "slug": "mozzarella-sticks",
+          "description": "6 breaded mozzarella sticks with a gooey centre. Served with marinara dip.",
+          "base_price": 4,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 7,
+          "image_url": "https://images.unsplash.com/photo-1574484184081-afea8a62f9b4?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Side Salad",
+          "slug": "side-salad",
+          "description": "Fresh mixed salad with lettuce, tomato, cucumber, onion, and red cabbage.",
+          "base_price": 2,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 8,
+          "image_url": "https://images.unsplash.com/photo-1551248429-40975aa4de74?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        }
+      ]
+    },
+    {
+      "name": "Kids Meals",
+      "slug": "kids-meals",
+      "description": "Smaller portions for smaller appetites. Each meal comes with chips and a drink.",
+      "sort_order": 9,
+      "image_url": "https://images.unsplash.com/photo-1606728035253-49e8a23146de?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Kids Burger Meal",
+          "slug": "kids-burger-meal",
+          "description": "Junior beef burger with ketchup, served with small chips and a Capri-Sun. For kids under 10.",
+          "base_price": 4.5,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy",
+            "Egg"
+          ],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1606728035253-49e8a23146de?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Cheese",
+              "price": 0.5
+            }
+          ]
+        },
+        {
+          "name": "Kids Chicken Nugget Meal (4 pcs)",
+          "slug": "kids-nugget-meal",
+          "description": "4 chicken nuggets with small chips, ketchup dip, and a Capri-Sun.",
+          "base_price": 4.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Egg"
+          ],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1606728035253-49e8a23146de?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Kids Fish Fingers (4 pcs)",
+          "slug": "kids-fish-fingers",
+          "description": "4 crispy fish fingers with small chips and a Capri-Sun.",
+          "base_price": 4.5,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Fish",
+            "Egg"
+          ],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1606728035253-49e8a23146de?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "slug": "desserts",
+      "description": "Sweet treats to finish your meal. Because there's always room for dessert.",
+      "sort_order": 10,
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Baklava (2 pcs)",
+          "slug": "baklava",
+          "description": "Traditional filo pastry with chopped nuts and honey syrup. Rich and sweet.",
+          "base_price": 3,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Nuts",
+            "Dairy"
+          ],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1601312378427-822b2b41da35?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Chocolate Fudge Cake",
+          "slug": "chocolate-fudge-cake",
+          "description": "Rich and indulgent chocolate fudge cake. Warm, gooey, and irresistible.",
+          "base_price": 3.5,
+          "is_popular": true,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy",
+            "Egg"
+          ],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": [
+            {
+              "name": "Ice Cream",
+              "price": 1.5
+            }
+          ]
+        },
+        {
+          "name": "New York Cheesecake",
+          "slug": "new-york-cheesecake",
+          "description": "Creamy baked cheesecake on a biscuit base. Classic dessert done right.",
+          "base_price": 3.5,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy",
+            "Egg"
+          ],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Ice Cream (2 scoops)",
+          "slug": "ice-cream",
+          "description": "Two scoops of creamy vanilla ice cream. Simple and satisfying.",
+          "base_price": 2.5,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [
+            "Dairy"
+          ],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1576506295286-5cda18df43e7?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Flavour",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Vanilla",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Chocolate",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Strawberry",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Chocolate Sauce",
+              "price": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "slug": "drinks",
+      "description": "Cold drinks to wash it all down.",
+      "sort_order": 11,
+      "image_url": "https://images.unsplash.com/photo-1592394533824-9440e5d68530?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Coca-Cola (330ml can)",
+          "slug": "coca-cola-can",
+          "description": "Ice-cold Coca-Cola. The classic.",
+          "base_price": 1.2,
+          "is_popular": true,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1592394533824-9440e5d68530?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Diet Coke (330ml can)",
+          "slug": "diet-coke-can",
+          "description": "Sugar-free, same great Coke taste.",
+          "base_price": 1.2,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1622543925917-763c34d1a86e?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Fanta (330ml can)",
+          "slug": "fanta-can",
+          "description": "Fruity Fanta orange. Bright and refreshing.",
+          "base_price": 1.2,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1592394533824-9440e5d68530?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Sprite (330ml can)",
+          "slug": "sprite-can",
+          "description": "Lemon-lime Sprite. Crisp and clean.",
+          "base_price": 1.2,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1592394533824-9440e5d68530?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Water (500ml)",
+          "slug": "water",
+          "description": "Still mineral water. Stay hydrated.",
+          "base_price": 0.8,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 5,
+          "image_url": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Coca-Cola (1.5L bottle)",
+          "slug": "coca-cola-bottle",
+          "description": "Large bottle of Coca-Cola. Perfect for sharing.",
+          "base_price": 2.5,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 6,
+          "image_url": "https://images.unsplash.com/photo-1592394533824-9440e5d68530?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Tango (330ml can)",
+          "slug": "tango-can",
+          "description": "Tango orange. Bold and zesty.",
+          "base_price": 1.2,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 7,
+          "image_url": "https://images.unsplash.com/photo-1592394533824-9440e5d68530?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        }
+      ]
+    },
+    {
+      "name": "Meal Deals",
+      "slug": "meal-deals",
+      "description": "Our best value combos. Save money when you bundle.",
+      "sort_order": 12,
+      "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Kebab Meal Deal",
+          "slug": "kebab-meal-deal",
+          "description": "Any small kebab + regular chips + can of drink. Save £1.50 vs buying separately.",
+          "base_price": 8.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Kebab Choice",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Doner Kebab (Small)",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Chicken Doner (Small)",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Falafel Kebab",
+                  "price_adjustment": 0
+                }
+              ]
+            },
+            {
+              "name": "Drink",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Coca-Cola",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Diet Coke",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Fanta",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Sprite",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Tango",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Water",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Upgrade to Large Kebab",
+              "price": 2
+            },
+            {
+              "name": "Upgrade to Cheesy Chips",
+              "price": 1
+            }
+          ]
+        },
+        {
+          "name": "Burger Meal Deal",
+          "slug": "burger-meal-deal",
+          "description": "Any burger + regular chips + can of drink. A proper meal deal.",
+          "base_price": 7.5,
+          "is_popular": true,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Burger Choice",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Beef Burger",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Cheeseburger",
+                  "price_adjustment": 0.8
+                },
+                {
+                  "name": "Chicken Burger",
+                  "price_adjustment": 0.5
+                },
+                {
+                  "name": "Veggie Burger",
+                  "price_adjustment": 0
+                }
+              ]
+            },
+            {
+              "name": "Drink",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Coca-Cola",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Diet Coke",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Fanta",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Sprite",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Tango",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Water",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Extra Patty",
+              "price": 2
+            },
+            {
+              "name": "Upgrade to Cheesy Chips",
+              "price": 1
+            }
+          ]
+        },
+        {
+          "name": "Pizza Deal",
+          "slug": "pizza-deal",
+          "description": "Any 10\" pizza + regular chips + can of drink. Pizza night, sorted.",
+          "base_price": 10,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Pizza Choice",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Margherita",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Pepperoni",
+                  "price_adjustment": 1
+                },
+                {
+                  "name": "Hawaiian",
+                  "price_adjustment": 1
+                },
+                {
+                  "name": "Vegetarian",
+                  "price_adjustment": 1
+                }
+              ]
+            },
+            {
+              "name": "Drink",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Coca-Cola",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Diet Coke",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Fanta",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Sprite",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Tango",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Water",
+                  "price_adjustment": 0
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Upgrade to 12\" Pizza",
+              "price": 2
+            },
+            {
+              "name": "Upgrade to Cheesy Chips",
+              "price": 1
+            }
+          ]
+        },
+        {
+          "name": "Family Feast",
+          "slug": "family-feast",
+          "description": "2 large kebabs + 2 large chips + garlic bread + 1.5L Coke. Feeds 3-4. Save £5!",
+          "base_price": 22,
+          "is_popular": false,
+          "is_vegetarian": false,
+          "is_vegan": false,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten",
+            "Dairy"
+          ],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [
+            {
+              "name": "Kebab 1",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Large Doner",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Large Chicken Doner",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Large Mixed",
+                  "price_adjustment": 2
+                }
+              ]
+            },
+            {
+              "name": "Kebab 2",
+              "option_type": "single",
+              "is_required": true,
+              "choices": [
+                {
+                  "name": "Large Doner",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Large Chicken Doner",
+                  "price_adjustment": 0
+                },
+                {
+                  "name": "Large Mixed",
+                  "price_adjustment": 2
+                }
+              ]
+            }
+          ],
+          "addons": [
+            {
+              "name": "Add 2 Desserts",
+              "price": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sauces & Extras",
+      "slug": "sauces-extras",
+      "description": "Extra sauces, dips, and everything you need to customise your order.",
+      "sort_order": 13,
+      "image_url": "https://images.unsplash.com/photo-1629533715324-93a45252b8b1?auto=format&fit=crop&w=1600&q=80",
+      "products": [
+        {
+          "name": "Garlic Mayo Dip",
+          "slug": "garlic-mayo",
+          "description": "Our signature garlic mayo. Creamy, garlicky, perfect with everything.",
+          "base_price": 0.8,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [
+            "Egg",
+            "Dairy"
+          ],
+          "sort_order": 1,
+          "image_url": "https://images.unsplash.com/photo-1629533715324-93a45252b8b1?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Chilli Sauce Dip",
+          "slug": "chilli-sauce",
+          "description": "Spicy chilli sauce. Adds proper heat to any dish.",
+          "base_price": 0.8,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": true,
+          "allergens": [],
+          "sort_order": 2,
+          "image_url": "https://images.unsplash.com/photo-1629905679018-1a1c5b89c50e?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "BBQ Sauce Dip",
+          "slug": "bbq-sauce",
+          "description": "Smoky BBQ sauce. Great with chicken and burgers.",
+          "base_price": 0.8,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 3,
+          "image_url": "https://images.unsplash.com/photo-1607375825089-83b91c0d1eb1?auto=format&fit=crop&w=1200&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Ketchup Dip",
+          "slug": "ketchup",
+          "description": "Classic ketchup. You know what it is.",
+          "base_price": 0.5,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 4,
+          "image_url": "https://images.unsplash.com/photo-1629533715324-93a45252b8b1?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Burger Sauce Dip",
+          "slug": "burger-sauce",
+          "description": "Tangy burger sauce. The secret to a perfect burger.",
+          "base_price": 0.8,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": false,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [
+            "Egg"
+          ],
+          "sort_order": 5,
+          "image_url": "https://images.unsplash.com/photo-1629533715324-93a45252b8b1?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Sweet Chilli Dip",
+          "slug": "sweet-chilli",
+          "description": "Sweet with a gentle kick. Perfect for chicken and wraps.",
+          "base_price": 0.8,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [],
+          "sort_order": 6,
+          "image_url": "https://images.unsplash.com/photo-1629533715324-93a45252b8b1?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Peri Peri Dip",
+          "slug": "peri-peri-dip",
+          "description": "Our special peri peri sauce in a dip pot. Brings the heat.",
+          "base_price": 0.8,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": true,
+          "allergens": [],
+          "sort_order": 7,
+          "image_url": "https://images.unsplash.com/photo-1629533715324-93a45252b8b1?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Extra Pitta Bread",
+          "slug": "extra-pitta",
+          "description": "A fresh, warm pitta bread. Perfect for mopping up.",
+          "base_price": 0.8,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": false,
+          "is_spicy": false,
+          "allergens": [
+            "Gluten"
+          ],
+          "sort_order": 8,
+          "image_url": "https://images.unsplash.com/photo-1629533715324-93a45252b8b1?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        },
+        {
+          "name": "Tub of Hummus",
+          "slug": "hummus-tub",
+          "description": "Creamy homemade hummus. Great with pitta or as a side.",
+          "base_price": 1.5,
+          "is_popular": false,
+          "is_vegetarian": true,
+          "is_vegan": true,
+          "is_gluten_free": true,
+          "is_spicy": false,
+          "allergens": [
+            "Sesame"
+          ],
+          "sort_order": 9,
+          "image_url": "https://images.unsplash.com/photo-1629533715324-93a45252b8b1?auto=format&fit=crop&w=1600&q=80",
+          "variants": [],
+          "options": [],
+          "addons": []
+        }
+      ]
+    }
+  ]
+}

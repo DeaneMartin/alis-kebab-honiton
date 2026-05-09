@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /api
+Disallow: /auth
+
+Sitemap: https://aliskebabhoniton.co.uk/sitemap.xml

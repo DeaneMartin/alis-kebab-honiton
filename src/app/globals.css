@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------------------------------------------------------
+   Base
+   --------------------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-warm-cream text-warm-dark antialiased;
+    font-feature-settings: 'ss01', 'ss02', 'cv01', 'cv11';
+  }
+
+  ::selection {
+    @apply bg-brand-500 text-white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.2);
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-display tracking-tightest;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Components
+   --------------------------------------------------------------------------- */
+@layer components {
+
+  /* Buttons -------------------------------------------------------------- */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-500 px-6 py-3 text-base font-semibold text-white shadow-soft
+      transition-all duration-200 hover:bg-brand-600 hover:shadow-glow-brand active:scale-[0.97]
+      disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:bg-brand-500 disabled:hover:shadow-soft;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-warm-dark/10 bg-white px-6 py-3 text-base font-semibold text-warm-dark
+      transition-all duration-200 hover:border-brand-500 hover:text-brand-500 active:scale-[0.97];
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-warm-light
+      transition-colors hover:text-warm-dark hover:bg-warm-dark/5;
+  }
+
+  .btn-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-warm-dark px-6 py-3 text-base font-semibold text-white
+      transition-all duration-200 hover:bg-warm-charcoal active:scale-[0.97];
+  }
+
+  /* Cards ---------------------------------------------------------------- */
+  .card {
+    @apply rounded-2xl bg-white shadow-soft border border-warm-dark/5 overflow-hidden;
+  }
+
+  .card-hover {
+    @apply card transition-all duration-300 ease-out hover:shadow-lift hover:-translate-y-1;
+  }
+
+  .card-glass {
+    @apply rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 shadow-soft overflow-hidden;
+  }
+
+  /* Inputs --------------------------------------------------------------- */
+  .input-field {
+    @apply w-full rounded-xl border border-warm-dark/15 bg-white px-4 py-3 text-warm-dark placeholder:text-warm-light/50
+      transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-brand-500/20 focus:border-brand-500;
+  }
+
+  /* Typography ----------------------------------------------------------- */
+  .section-eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] uppercase text-brand-500;
+  }
+
+  .section-title {
+    @apply font-display text-3xl font-bold text-warm-dark tracking-tightest sm:text-4xl lg:text-5xl;
+  }
+
+  .section-lede {
+    @apply mt-3 text-base text-warm-light leading-relaxed sm:text-lg max-w-2xl;
+  }
+
+  /* Badges --------------------------------------------------------------- */
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+
+  .badge-popular {
+    @apply badge bg-brand-500 text-white shadow-glow-brand;
+  }
+
+  .badge-veggie {
+    @apply badge bg-green-500/95 text-white;
+  }
+
+  .badge-spicy {
+    @apply badge bg-saffron-500 text-white;
+  }
+
+  /* Decorative ----------------------------------------------------------- */
+  .gradient-text-fire {
+    @apply bg-gradient-to-br from-brand-500 via-saffron-500 to-amber-400 bg-clip-text text-transparent;
+  }
+
+  .gradient-border-fire {
+    background: linear-gradient(white, white) padding-box,
+                linear-gradient(135deg, #DC2626, #E8810E) border-box;
+    border: 2px solid transparent;
+  }
+
+  .glow-ring-brand {
+    @apply ring-1 ring-brand-500/20 shadow-glow-brand;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Sticky scrollspy chips ---------------------------------------------- */
+  .scroll-chip {
+    @apply shrink-0 rounded-full border-2 border-warm-dark/10 bg-white px-4 py-2 text-sm font-semibold text-warm-dark
+      transition-all duration-200 hover:border-brand-500 hover:text-brand-500;
+  }
+
+  .scroll-chip-active {
+    @apply border-brand-500 bg-brand-500 text-white shadow-glow-brand;
+  }
+
+  /* Skeleton ------------------------------------------------------------- */
+  .skeleton {
+    @apply rounded-xl bg-gradient-to-r from-warm-dark/5 via-warm-dark/10 to-warm-dark/5 bg-[length:200%_100%] animate-shimmer;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Utilities
+   --------------------------------------------------------------------------- */
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .mask-fade-bottom {
+    mask-image: linear-gradient(to bottom, black 70%, transparent);
+    -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent);
+  }
+
+  .grain {
+    position: relative;
+  }
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: var(--tw-bg-noise, none);
+    opacity: 0.04;
+    mix-blend-mode: overlay;
+    pointer-events: none;
+  }
+}

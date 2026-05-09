@@ -1,0 +1,81 @@
+{
+  "$schema": "Sample menu for Ali's Kebab House — see scripts/import-menu.mjs",
+  "categories": [
+    {
+      "name": "Kebabs",
+      "slug": "kebabs",
+      "description": "Freshly grilled kebabs in warm pitta with salad",
+      "sort_order": 1,
+      "image_url": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=1200&q=80",
+      "products": [
+        { "name": "Doner Kebab",      "slug": "doner-kebab",      "description": "Classic doner shaved off the spit, packed in warm pitta with crisp salad and your choice of sauce.", "base_price": 6.50, "is_popular": true,  "allergens": ["Gluten", "Dairy"],          "image_url": "https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "Small", "price_adjustment": 0, "is_default": true }, { "name": "Large", "price_adjustment": 2.00 }] },
+        { "name": "Chicken Doner",    "slug": "chicken-doner",    "description": "Tender marinated chicken doner with crunchy salad and pitta.",                                  "base_price": 6.50, "is_popular": true,  "allergens": ["Gluten", "Dairy"],          "image_url": "https://images.unsplash.com/photo-1633321702518-7feccafb94d5?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "Small", "price_adjustment": 0, "is_default": true }, { "name": "Large", "price_adjustment": 2.00 }] },
+        { "name": "Lamb Shish",       "slug": "lamb-shish",       "description": "Marinated cubes of lamb chargrilled on the skewer, served with pitta and salad.",               "base_price": 8.50, "allergens": ["Gluten"],                          "image_url": "https://images.unsplash.com/photo-1626082929543-5bab709c0e51?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "Small", "price_adjustment": 0, "is_default": true }, { "name": "Large", "price_adjustment": 2.50 }] },
+        { "name": "Chicken Shish",    "slug": "chicken-shish",    "description": "Marinated chicken breast chargrilled and served with pitta and salad.",                         "base_price": 7.50, "is_popular": true,  "allergens": ["Gluten"],                          "image_url": "https://images.unsplash.com/photo-1604908554007-b0d5c19a5947?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "Small", "price_adjustment": 0, "is_default": true }, { "name": "Large", "price_adjustment": 2.50 }] },
+        { "name": "Kofta Kebab",      "slug": "kofta-kebab",      "description": "Spiced minced lamb kofta, chargrilled to order.",                                                "base_price": 7.50, "is_spicy": true,    "allergens": ["Gluten"],                          "image_url": "https://images.unsplash.com/photo-1606755962773-d324e2dabd9b?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "Small", "price_adjustment": 0, "is_default": true }, { "name": "Large", "price_adjustment": 2.50 }] },
+        { "name": "Mixed Kebab",      "slug": "mixed-kebab",      "description": "The full set — doner, chicken shish, and lamb shish all in one.",                                "base_price": 9.50, "is_popular": true,  "allergens": ["Gluten", "Dairy"],          "image_url": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "Small", "price_adjustment": 0, "is_default": true }, { "name": "Large", "price_adjustment": 3.00 }] },
+        { "name": "Falafel Kebab",    "slug": "falafel-kebab",    "description": "Homemade falafel with hummus, salad and pitta — fully vegetarian.",                              "base_price": 6.00, "is_vegetarian": true,                                  "allergens": ["Gluten", "Sesame"],                "image_url": "https://images.unsplash.com/photo-1593001872095-7d5b3868fb1d?auto=format&fit=crop&w=1200&q=80" }
+      ]
+    },
+    {
+      "name": "Combination Kebabs",
+      "slug": "combination-kebabs",
+      "description": "Big platters for serious appetites",
+      "sort_order": 2,
+      "image_url": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1200&q=80",
+      "products": [
+        { "name": "Mixed Grill Platter",  "slug": "mixed-grill",     "description": "Doner, lamb shish, chicken shish & kofta with chips and salad. The lot.",     "base_price": 14.50, "is_popular": true, "allergens": ["Gluten", "Dairy"], "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80" },
+        { "name": "Family Kebab Platter", "slug": "family-platter",  "description": "Feeds 3–4. Massive platter with 4 pittas, fresh salad and a mountain of chips.", "base_price": 26.00, "allergens": ["Gluten", "Dairy"], "image_url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80" }
+      ]
+    },
+    {
+      "name": "Burgers",
+      "slug": "burgers",
+      "description": "Proper burgers, quality beef and chicken",
+      "sort_order": 4,
+      "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80",
+      "products": [
+        { "name": "Beef Burger",   "slug": "beef-burger",   "description": "Quarter-pounder with lettuce, tomato and house burger sauce.",          "base_price": 4.00, "is_popular": true, "allergens": ["Gluten", "Dairy", "Egg"],          "image_url": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "Single", "price_adjustment": 0, "is_default": true }, { "name": "Double", "price_adjustment": 2.50 }] },
+        { "name": "Cheeseburger",  "slug": "cheeseburger",  "description": "Quarter-pounder with melted American cheese.",                          "base_price": 4.80, "is_popular": true, "allergens": ["Gluten", "Dairy", "Egg"],          "image_url": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "Single", "price_adjustment": 0, "is_default": true }, { "name": "Double", "price_adjustment": 2.50 }] },
+        { "name": "Chicken Burger","slug": "chicken-burger","description": "Crispy breaded chicken fillet with mayo and shredded lettuce.",         "base_price": 4.50, "is_popular": true, "allergens": ["Gluten", "Dairy", "Egg"],          "image_url": "https://images.unsplash.com/photo-1606755962773-d324e2dabd9b?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "Single", "price_adjustment": 0, "is_default": true }, { "name": "Double", "price_adjustment": 3.00 }] },
+        { "name": "Veggie Burger", "slug": "veggie-burger", "description": "Vegetable patty with fresh toppings — fully veggie.",                    "base_price": 4.00, "is_vegetarian": true,                  "allergens": ["Gluten", "Dairy", "Egg"],          "image_url": "https://images.unsplash.com/photo-1520072959219-c595dc870360?auto=format&fit=crop&w=1200&q=80" }
+      ]
+    },
+    {
+      "name": "Pizzas",
+      "slug": "pizzas",
+      "description": "Hand-stretched, loaded with toppings",
+      "sort_order": 5,
+      "image_url": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1200&q=80",
+      "products": [
+        { "name": "Margherita", "slug": "margherita", "description": "San Marzano tomato, fior di latte mozzarella, fresh basil.", "base_price": 7.00, "is_vegetarian": true, "allergens": ["Gluten", "Dairy"], "image_url": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "10\"", "price_adjustment": 0, "is_default": true }, { "name": "12\"", "price_adjustment": 3.00 }, { "name": "14\"", "price_adjustment": 5.00 }] },
+        { "name": "Pepperoni",  "slug": "pepperoni",  "description": "Tomato, mozzarella, smoky pepperoni.",                            "base_price": 8.50, "is_popular": true,    "allergens": ["Gluten", "Dairy"], "image_url": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "10\"", "price_adjustment": 0, "is_default": true }, { "name": "12\"", "price_adjustment": 3.00 }, { "name": "14\"", "price_adjustment": 5.00 }] },
+        { "name": "Meat Feast", "slug": "meat-feast", "description": "Pepperoni, ham, beef, chicken, and a generous load of cheese.", "base_price": 10.50, "is_popular": true,   "allergens": ["Gluten", "Dairy"], "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80", "variants": [{ "name": "10\"", "price_adjustment": 0, "is_default": true }, { "name": "12\"", "price_adjustment": 3.00 }, { "name": "14\"", "price_adjustment": 5.00 }] }
+      ]
+    },
+    {
+      "name": "Sides",
+      "slug": "sides",
+      "description": "Chips, rings, and all the extras",
+      "sort_order": 7,
+      "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1200&q=80",
+      "products": [
+        { "name": "Chips",        "slug": "chips",        "description": "Hand-cut chips, golden and crispy.",        "base_price": 2.50, "is_popular": true, "is_vegetarian": true, "image_url": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1200&q=80" },
+        { "name": "Cheesy Chips", "slug": "cheesy-chips", "description": "Chips smothered in melted cheese.",         "base_price": 3.50, "is_vegetarian": true, "allergens": ["Dairy"],                "image_url": "https://images.unsplash.com/photo-1599921841143-819065a55cc6?auto=format&fit=crop&w=1200&q=80" },
+        { "name": "Onion Rings",  "slug": "onion-rings",  "description": "Crisp battered onion rings.",               "base_price": 3.00, "is_vegetarian": true, "allergens": ["Gluten"],               "image_url": "https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=1200&q=80" }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "slug": "drinks",
+      "description": "Cold drinks to wash it down",
+      "sort_order": 10,
+      "image_url": "https://images.unsplash.com/photo-1592394533824-9440e5d68530?auto=format&fit=crop&w=1200&q=80",
+      "products": [
+        { "name": "Coke 330ml",      "slug": "coke-330",      "description": "Coca-Cola can — chilled.",  "base_price": 1.50, "image_url": "https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=1200&q=80" },
+        { "name": "Diet Coke 330ml", "slug": "diet-coke-330", "description": "Diet Coke can — chilled.",  "base_price": 1.50, "image_url": "https://images.unsplash.com/photo-1622543925917-763c34d1a86e?auto=format&fit=crop&w=1200&q=80" },
+        { "name": "Water 500ml",     "slug": "water-500",     "description": "Still mineral water.",      "base_price": 1.20, "image_url": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1200&q=80" }
+      ]
+    }
+  ]
+}

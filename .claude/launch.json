@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "alis-kebab",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["--no-install", "next", "dev", "-p", "3001"],
+      "port": 3001
+    }
+  ]
+}

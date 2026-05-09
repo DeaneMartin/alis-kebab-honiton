@@ -1,0 +1,12 @@
+import { ChefScreenClient } from './client';
+
+export const dynamic = 'force-dynamic';
+
+export const metadata = {
+  title: "Kitchen Display | Ali's Kebab House",
+  robots: { index: false, follow: false },
+};
+
+export default function ChefPage() {
+  return <ChefScreenClient />;
+}

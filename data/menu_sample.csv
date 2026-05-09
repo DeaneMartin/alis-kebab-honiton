@@ -1,0 +1,17 @@
+category_slug,category_name,product_slug,product_name,description,base_price,is_popular,is_vegetarian,is_spicy,allergens,variants
+kebabs,Kebabs,doner-kebab,Doner Kebab,"Classic doner with fresh salad and pitta",6.50,true,false,false,"Gluten;Dairy","Small:0;Large:2.00"
+kebabs,Kebabs,chicken-doner,Chicken Doner,"Tender chicken doner with fresh salad",6.50,true,false,false,"Gluten;Dairy","Small:0;Large:2.00"
+kebabs,Kebabs,lamb-shish,Lamb Shish,"Marinated lamb cubes, chargrilled",8.50,false,false,false,"Gluten","Small:0;Large:2.50"
+kebabs,Kebabs,chicken-shish,Chicken Shish,"Marinated chicken breast, chargrilled",7.50,true,false,false,"Gluten","Small:0;Large:2.50"
+kebabs,Kebabs,kofta-kebab,Kofta Kebab,"Spiced minced lamb kofta",7.50,false,false,true,"Gluten","Small:0;Large:2.50"
+kebabs,Kebabs,mixed-kebab,Mixed Kebab,"Doner, chicken shish & lamb shish",9.50,true,false,false,"Gluten;Dairy","Small:0;Large:3.00"
+kebabs,Kebabs,falafel-kebab,Falafel Kebab,"Homemade falafel with hummus & salad",6.00,false,true,false,"Gluten;Sesame",
+combination-kebabs,Combination Kebabs,mixed-grill,Mixed Grill Platter,"Doner, lamb shish, chicken shish & kofta with chips",14.50,true,false,false,"Gluten;Dairy",
+combination-kebabs,Combination Kebabs,family-platter,Family Kebab Platter,"Feeds 3-4. Massive platter with 4 pittas, salad & chips",26.00,false,false,false,"Gluten;Dairy",
+burgers,Burgers,beef-burger,Beef Burger,"Quarter-pounder with lettuce, tomato & burger sauce",4.00,true,false,false,"Gluten;Dairy;Egg","Single:0;Double:2.50"
+burgers,Burgers,cheeseburger,Cheeseburger,"Quarter-pounder with melted cheese",4.80,true,false,false,"Gluten;Dairy;Egg","Single:0;Double:2.50"
+burgers,Burgers,chicken-burger,Chicken Burger,"Crispy breaded chicken fillet with mayo",4.50,true,false,false,"Gluten;Dairy;Egg","Single:0;Double:3.00"
+sides,Sides,chips,Chips,"Hand-cut chips",2.50,true,true,false,,
+sides,Sides,cheesy-chips,Cheesy Chips,"Chips with melted cheese",3.50,false,true,false,"Dairy",
+drinks,Drinks,coke-330,Coke 330ml,"Coca-Cola can",1.50,false,false,false,,
+drinks,Drinks,water-500,Water 500ml,"Still mineral water",1.20,false,false,false,,

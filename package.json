@@ -1,0 +1,53 @@
+{
+  "name": "alis-kebab-honiton",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Direct online ordering for Ali's Kebab House, Honiton",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:migrate": "npx supabase migration up",
+    "db:seed": "node scripts/import-menu.mjs data/menu_live.json",
+    "db:reset": "npx supabase db reset",
+    "seed": "node scripts/import-menu.mjs data/menu_live.json",
+    "seed:fallback": "tsx scripts/build-menu-json.ts && node scripts/import-menu.mjs data/menu_full.json",
+    "import-menu": "node scripts/import-menu.mjs",
+    "build-menu": "tsx scripts/build-menu-json.ts",
+    "smoke": "node scripts/smoke-test.mjs",
+    "validate-images": "node scripts/validate-images.mjs"
+  },
+  "dependencies": {
+    "@stripe/react-stripe-js": "^6.3.0",
+    "@stripe/stripe-js": "^5.6.0",
+    "@supabase/ssr": "^0.6.0",
+    "@supabase/supabase-js": "^2.49.4",
+    "clsx": "^2.1.1",
+    "date-fns": "^4.1.0",
+    "lucide-react": "^0.484.0",
+    "next": "14.2.29",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "resend": "^4.2.0",
+    "stripe": "^17.7.0",
+    "tailwind-merge": "^3.0.2",
+    "uuid": "^11.1.0",
+    "zod": "^3.24.3",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@netlify/plugin-nextjs": "^5.0.0",
+    "@types/node": "^22.13.10",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/uuid": "^10.0.0",
+    "autoprefixer": "^10.4.21",
+    "dotenv": "^17.4.2",
+    "pg": "^8.20.0",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
